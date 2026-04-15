@@ -1,0 +1,14 @@
+Name	Quantity	Component
+RRiN	1	10 k? Resistor
+RRf	1	40 k? Resistor
+ULM35	1	 Temperature Sensor [TMP36]
+P1	1	"8.4 , 0.2  Power Supply"
+UOp-Amp	1	 741 Operational Amplifier
+U2	1	 Arduino Uno R3
+D1	1	Red LED
+R6	1	100 ? Resistor
+PIEZO1	1	 Piezo
+Digit1	1	Anode 7 Segment Display
+"R7, R8, R10, R11, R12, R14, R15"	7	300 ? Resistor
+Meter1	1	Voltage Multimeter
+P2	1	"5 , 5  Power Supply"
